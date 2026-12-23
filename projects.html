@@ -1,0 +1,223 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="陈福康的代表作：个人学习档案网站，以及 Python 课程实验的任务、方法、本人贡献和运行结果。">
+  <meta name="theme-color" content="#f6d63f">
+  <title>作品与课程实验 | 通信工程学习档案</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-projects">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="陈福康通信工程学习档案首页">
+      <span class="brand-mark" aria-hidden="true">信</span>
+      <span class="brand-type"><strong>陈福康</strong><small>NAIWA · COMMUNICATION LAB</small></span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link" href="about.html">关于我</a>
+      <a class="nav-link is-active" href="projects.html" aria-current="page">学习档案</a>
+      <a class="nav-link" href="contact.html">联系我</a>
+    </nav>
+    <a class="header-cta" href="about.html">认识陈福康 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main" class="inner-main">
+    <section class="page-hero projects-hero section-shell">
+      <div class="page-hero-copy">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span> PROJECTS / 03</p>
+        <h1>这个网站，<br>就是我的<span>代表作。</span></h1>
+        <p class="page-lead">《Python程序设计》期末大作业：一个能公开访问的静态个人网站。四页内容、一套共享样式，记录我的专业学习、Python 课程实验和网页制作过程。</p>
+      </div>
+      <div class="project-count" aria-label="代表作数量">
+        <strong>01</strong>
+        <span>个代表作<br>网站就是作品</span>
+      </div>
+    </section>
+
+    <section class="project-showcase section-shell" aria-labelledby="site-project-title">
+      <div class="project-showcase-copy">
+        <p class="section-label">REPRESENTATIVE WORK / 作品 01</p>
+        <h2 id="site-project-title">陈福康的<br>个人学习档案网站</h2>
+        <p class="project-showcase-lead">我没有把课堂练习包装成工程项目，而是把“如何介绍自己、如何记录学习过程”做成了一个真实可浏览的网站。它既是期末大作业的成果，也是我目前最完整的一次网页实践。</p>
+        <dl class="project-facts">
+          <div>
+            <dt>任务</dt>
+            <dd>完成四页静态个人网站，让访客从首页找到本人介绍、学习经历、代表作和联系方式。</dd>
+          </div>
+          <div>
+            <dt>方法</dt>
+            <dd>用 HTML5 组织内容，CSS 统一配色、字号层级、导航和页脚；用 Flex/Grid 排版，用媒体查询适配窄屏，用相对路径连接四个页面和 assets。</dd>
+          </div>
+          <div>
+            <dt>本人贡献</dt>
+            <dd>确定“信号—系统—表达”的栏目线索，整理个人经历和课程实验，编写 index、about、projects、contact 四页及共享 style.css，逐页检查导航、图片替代文字和 375 像素宽度显示。</dd>
+          </div>
+          <div>
+            <dt>成果</dt>
+            <dd>四页均可通过导航直接到达，当前页有高亮；图片有 alt 文字；无构建工具，双击 index.html 即可浏览。作品页还加入了四组 Python 课程实验及其运行截图。</dd>
+          </div>
+        </dl>
+        <a class="text-link" href="index.html">打开网站首页 <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="project-shot">
+        <img src="assets/images/site-home.png" alt="陈福康个人学习档案网站首页截图">
+        <figcaption>作品截图 / 首页：个人照片、身份信息和作品入口</figcaption>
+      </figure>
+    </section>
+
+    <section class="site-shots section-shell" aria-labelledby="site-shots-title">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="section-label">PAGE TOUR / 四页截图</p>
+          <h2 id="site-shots-title">四个页面，同一个导航和视觉系统。</h2>
+        </div>
+        <p>四页放在同一层，使用同一份 assets/style.css；每页的导航顺序一致，并用深色胶囊标出当前栏目。</p>
+      </div>
+      <div class="site-shot-grid">
+        <figure>
+          <img src="assets/images/site-home.png" alt="网站首页截图，包含个人照片和作品入口">
+          <figcaption>01 / 首页：先说明我是谁，再引导访客看作品。</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/site-about.png" alt="网站关于页截图，包含个人照片和学习经历时间线">
+          <figcaption>02 / 关于我：照片、个人档案和带时间的经历。</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/site-projects.png" alt="网站作品页截图，包含作品任务和四页截图">
+          <figcaption>03 / 学习档案：这个网站本身作为代表作被说明。</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/site-contact.png" alt="网站联系页截图，包含联系说明和后续入口">
+          <figcaption>04 / 联系我：公开邮箱已经上线，GitHub 主页待补充。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="process-section">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="section-label">MY PROCESS / 制作过程</p>
+          <h2>从“能看”到“知道我在做什么”</h2>
+        </div>
+        <ol class="process-list">
+          <li>
+            <span>01</span>
+            <h3>先定结构</h3>
+            <p>把内容分成首页、关于、作品、联系四页，先画清楚每一页要让访客看到什么，再决定导航和内容顺序。</p>
+          </li>
+          <li>
+            <span>02</span>
+            <h3>再统一视觉</h3>
+            <p>把颜色、字号、卡片、边框和页脚集中写进 style.css，避免四个页面各做各的；标题和正文用不同层级，让阅读顺序清楚。</p>
+          </li>
+          <li>
+            <span>03</span>
+            <h3>最后测试与修改</h3>
+            <p>检查四页之间的导航、图片 alt 和手机宽度显示。作品页原来只有三个概念卡片，后来改成“这个网站本身”的任务、方法、贡献和成果，并补上截图和实验源码。</p>
+          </li>
+        </ol>
+        <div class="process-note">
+          <p class="section-label">A REAL FIX / 一次实际修改</p>
+          <h3>作品页一开始只有概念图，看不出本人贡献。</h3>
+          <p>问题：原来的“学习档案”页展示三张信号、链路和网络概念卡片，没有任务说明、个人贡献和运行证据，看起来更像方向介绍。</p>
+          <p>修改：把网站本身写成作品 01，补充任务、方法、本人贡献和成果，加入四页截图；再把四组 Python 课程实验放到下方，附结果截图和源码链接。</p>
+          <p>复测：逐页检查导航和图片；在窄窗口下确认页面可以纵向阅读，没有意外横向滚动。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="labs-section section-shell" aria-labelledby="labs-title">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="section-label">PYTHON COURSE / 课程实验</p>
+          <h2 id="labs-title">四组课程实验：任务、结果和代码。</h2>
+        </div>
+        <p>下面四组实验都来自本学期的 Python 程序设计课程；截图是本人运行结果，源码放在 experiments 目录中，可点击复核。</p>
+      </div>
+
+      <div class="lab-grid">
+        <article class="lab-card">
+          <figure class="lab-visual">
+            <img src="assets/images/lab1-u10.png" alt="u=10 时绘制的五星红旗，旗面宽 300、高 200 像素">
+            <img src="assets/images/lab1-u20.png" alt="u=20 时绘制的五星红旗，旗面宽 600、高 400 像素">
+          </figure>
+          <div class="lab-body">
+            <span class="lab-tag">PYTHON LAB 01</span>
+            <h3>五星红旗绘制与缩放</h3>
+            <p><strong>任务：</strong>输入每格像素数 u（10～20），用 turtle 画 30u×20u 的旗面，再调用 draw_stars(u) 画五颗星。</p>
+            <p><strong>结果：</strong>u=10 时宽 300、高 200、面积 60000；u=20 时宽 600、高 400、面积 240000。宽高变 2 倍，面积变 4 倍。</p>
+            <p><strong>代码：</strong>width = 30 * u、height = 20 * u、area = width * height；五角星由 stars.py 的 draw_stars(u) 复用绘制。</p>
+            <a class="text-link" href="experiments/lab1/lab1.py">查看 lab1.py <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="lab-card">
+          <figure class="lab-visual single">
+            <img src="assets/images/lab2-run.png" alt="成绩分级与及格人数统计实验的运行结果截图">
+          </figure>
+          <div class="lab-body">
+            <span class="lab-tag">PYTHON LAB 02</span>
+            <h3>成绩分级与及格人数统计</h3>
+            <p><strong>任务：</strong>连续输入 5 名同学的成绩，用 if/elif/else 判断等级，统计总分、平均分和及格人数。</p>
+            <p><strong>结果：</strong>输入 59、60、75、89、90，得到总分 373、平均 74.6、及格 4 人；输入 5 个 60，得到总分 300、平均 60.0、及格 5 人。</p>
+            <p><strong>代码：</strong>90～100 为优秀，60～89 为及格；循环中用 total += score 累加，score >= 60 时 pass_count 加 1。</p>
+            <a class="text-link" href="experiments/lab2/lab2.py">查看 lab2.py <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="lab-card">
+          <figure class="lab-visual single">
+            <img src="assets/images/lab3-run.png" alt="文具购物与满减结算实验的运行结果截图">
+          </figure>
+          <div class="lab-body">
+            <span class="lab-tag">PYTHON LAB 03</span>
+            <h3>文具购物与满减结算</h3>
+            <p><strong>任务：</strong>用函数计算笔和本子的小计，再按“满 20 元减 2 元”得到实付金额，并打印购物小票。</p>
+            <p><strong>结果：</strong>2 支笔、3 本本子：4+15=19 元，不满 20 元，实付 19 元；5 支笔、2 本本子：10+10=20 元，刚好满减，实付 18 元。</p>
+            <p><strong>代码：</strong>subtotal(price, quantity) 返回 price * quantity；pay(total) 在 total >= 20 时返回 total - 2，否则原价返回。</p>
+            <a class="text-link" href="experiments/lab3/lab3.py">查看 lab3.py <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="lab-card">
+          <figure class="lab-visual">
+            <img src="assets/images/lab4-sports.png" alt="sports.txt 词频统计生成的运动项目词云">
+            <img src="assets/images/lab4-policy.png" alt="policy.txt 政策文本词频统计生成的中文词云">
+          </figure>
+          <div class="lab-body">
+            <span class="lab-tag">PYTHON LAB 04</span>
+            <h3>词频统计与词云绘制</h3>
+            <p><strong>任务：</strong>用列表保存原始记录，用集合求不同词数，用字典统计词频，并用 jieba、wordcloud 生成词云。</p>
+            <p><strong>结果：</strong>sports.txt 共 6 条、3 个不同项目：跑步 3 次、篮球 2 次、游泳 1 次；policy.txt 共 2971 个词、1265 个不同词，前三词为农村 66、乡村 49、农业 46。</p>
+            <p><strong>代码：</strong>遍历 words；word 已在 counts 中就 += 1，否则记为 1；show_result 按次数排序并生成词云。</p>
+            <a class="text-link" href="experiments/lab4/lab4.py">查看 lab4.py <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">信</span>
+        <span class="brand-type"><strong>陈福康</strong><small>NAIWA · COMMUNICATION LAB</small></span>
+      </a>
+      <p>围绕通信工程学习与网页表达制作的个人作品站；奶蛙继续担任本站的视觉观察员。</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CHEN FUKANG × NAIWA</span>
+      <nav aria-label="页脚导航">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我</a>
+        <a href="contact.html">联系我</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
+
